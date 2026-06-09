@@ -1,16 +1,51 @@
-## Hi there 👋
+# Hi there, I'm Sayden! 👋
+### 🚀 Data Analyst | Junior Full Stack Developer | Cyber Security Enthusiast
 
-<!--
-**dhapinyani97-tech/dhapinyani97-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An ambitious and fast-learning tech enthusiast transitioning into the world of Data Science, Web Development, and Digital Security. I bridge the gap between data-driven insights and secure, scalable web solutions. Available for freelance projects and side hustles!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack & Tools
+
+### 📊 Data Analytics
+*   **Languages:** Python (Pandas, NumPy)
+*   **Platforms:** Kaggle, Google Colab
+*   **Core Focus:** Data Cleaning, Exploratory Data Analysis (EDA), Data Visualization, Machine Learning (ML) Strategy
+
+### 🌐 Full Stack Development (On-Going)
+*   **Frontend Basics:** HTML5, CSS3, JavaScript
+*   **Backend & Databases:** Python, MySQL, Git & GitHub
+
+### 🛡️ Cyber Security & Systems
+*   **Environments:** Termux, Linux Command Line (CLI)
+*   **Interests:** Network Security, Pentesting Basics, System Hardening
+
+---
+
+## 📈 Featured Projects (My Kaggle Portfolios)
+
+### 🔮 1. Data Analysis: Vietnam Retail Sales 2024 - Executive EDA & Strategy
+*   **Description:** Analyzing and cleaning 2024 retail sales data in Vietnam to extract executive-level insights and business strategies.
+*   **Tools Used:** Python, Pandas, Seaborn, EDA
+*   **My Work:** [https://www.kaggle.com/code/sayden17/vietnam-retail-sales-2024-executive-eda-strate]
+
+### 🔮 2. Machine Learning: Telecom Churn Prediction - ML Strategy
+*   **Description:** Building predictive machine learning models to identify telecom customer churn and developing strategic retention plans.
+*   **Tools Used:** Python, Scikit-Learn, Machine Learning, Data Modeling
+*   **My Work:** [https://www.kaggle.com/code/sayden17/telecom-churn-prediction-ml-strategy-by-sayden]
+
+### 🔮 3. Data Visualization: Global Super Store Dashboard
+*   **Description:** Creating a comprehensive and interactive data analysis dashboard to monitor the global sales performance of a superstore.
+*   **Tools Used:** Python, Plotly, Data Visualization / Dashboarding
+*   **My Work:** [https://www.kaggle.com/code/sayden17/global-superstore-dashboard-interactive-bi-by-me]
+
+-
+
+
+
+## ⚡ Connect With Me
+
+*   💼 **Looking for:** Freelance / Side Hustle opportunities in Data Entry, Data Cleaning, Dashboard Creation, and Script Automation.
+*   📫 **How to reach me:** [dhapinyani97@gmail.com]
+
+*"Turning raw data into insights, and securing the code from the ground up."*
